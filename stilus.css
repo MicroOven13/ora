@@ -1,0 +1,109 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0px;
+}
+
+main {
+    max-width: 1000px;
+    width: 80%;
+    margin: auto;
+    background-color: bisque;
+    padding: 10px;
+}
+
+nav ul {
+    display: grid;
+    grid-template-columns: 100px 100px;
+    list-style-type: none;
+    gap: 3px;
+    padding: 0px;
+}
+
+nav{
+    background-color: rgb(189, 37, 37);
+}
+
+nav ul li {
+    background-color: blueviolet;
+    text-align: center;
+    padding: 5px 10px;
+}
+
+nav ul a {
+    text-decoration: none;
+    color: whitesmoke;
+}
+
+nav ul li:hover {
+    background-color: indianred;
+}
+
+header {
+    padding: 60px 0 0 0;
+}
+
+/* Position */
+
+nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 10;
+}
+#elso {
+    border: 1px solid brown;
+    padding: 10px;
+    position: relative; /* amihez képest akarom aelhelyezni az elemet, arra kell ráírni a position:relativet */
+}
+
+
+#elso span {
+    color: red;
+    font-weight: bold;
+    font-size: 20px;
+    position: absolute;
+    right: 10px;
+    bottom: 10px;
+}
+
+.kosar {
+    position: relative;
+    width: 30px;
+}
+
+#szam {
+    position: absolute;
+    color: blue;
+    right: 1px;
+    top: -7px;
+}
+
+.fejlec {
+    position: sticky;
+}
+.kartya{
+  width: 275px;
+  border: 1px solid brown;
+  background: white;
+  position: relative;
+  margin: 20px 0;
+  overflow: hidden;
+}
+
+.kartya img {
+    width: 100%;
+}
+
+.kiemelt{
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: blue;
+  color: white;
+  padding: 4px 8px;
+  font-size: 12px;
+}
